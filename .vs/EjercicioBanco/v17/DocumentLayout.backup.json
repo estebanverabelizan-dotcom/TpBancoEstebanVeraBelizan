@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|c:\\users\\sanic\\downloads\\ejerciciobanco\\ejerciciobanco\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|solutionrelative:ejerciciobanco\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|c:\\users\\sanic\\downloads\\ejerciciobanco\\ejerciciobanco\\cuenta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|solutionrelative:ejerciciobanco\\cuenta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|c:\\users\\sanic\\downloads\\ejerciciobanco\\ejerciciobanco\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|solutionrelative:ejerciciobanco\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|c:\\users\\sanic\\downloads\\ejerciciobanco\\ejerciciobanco\\cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|solutionrelative:ejerciciobanco\\cliente.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|c:\\users\\sanic\\downloads\\ejerciciobanco\\ejerciciobanco\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|solutionrelative:ejerciciobanco\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|c:\\users\\sanic\\downloads\\ejerciciobanco\\ejerciciobanco\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{2EF152A0-5F33-4E20-9865-C4B39FCC8AA5}|EjercicioBanco\\EjercicioBanco.vbproj|solutionrelative:ejerciciobanco\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cuenta.vb",
+              "DocumentMoniker": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Cuenta.vb",
+              "RelativeDocumentMoniker": "EjercicioBanco\\Cuenta.vb",
+              "ToolTip": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Cuenta.vb",
+              "RelativeToolTip": "EjercicioBanco\\Cuenta.vb",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T01:42:50.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cliente.vb",
+              "DocumentMoniker": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Cliente.vb",
+              "RelativeDocumentMoniker": "EjercicioBanco\\Cliente.vb",
+              "ToolTip": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Cliente.vb",
+              "RelativeToolTip": "EjercicioBanco\\Cliente.vb",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAcwDMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T01:36:17.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Form1.vb",
+              "RelativeDocumentMoniker": "EjercicioBanco\\Form1.vb",
+              "ToolTip": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Form1.vb",
+              "RelativeToolTip": "EjercicioBanco\\Form1.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwB8AAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T01:32:56.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Form2.vb",
+              "RelativeDocumentMoniker": "EjercicioBanco\\Form2.vb",
+              "ToolTip": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Form2.vb",
+              "RelativeToolTip": "EjercicioBanco\\Form2.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T01:40:38.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Form1.vb",
+              "RelativeDocumentMoniker": "EjercicioBanco\\Form1.vb",
+              "ToolTip": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Form1.vb [Dise\u00F1o]",
+              "RelativeToolTip": "EjercicioBanco\\Form1.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T01:07:25.177Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Form2.vb",
+              "RelativeDocumentMoniker": "EjercicioBanco\\Form2.vb",
+              "ToolTip": "C:\\Users\\Sanic\\Downloads\\EjercicioBanco\\EjercicioBanco\\Form2.vb [Dise\u00F1o]",
+              "RelativeToolTip": "EjercicioBanco\\Form2.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-18T01:36:58.906Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
